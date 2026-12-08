@@ -18,6 +18,11 @@ Each of you plays on your own computer, with your own camera behind your own fig
 
 Netcode notes: the host's computer runs the physics, and the guest sees the fight about 80 ms behind plus the ping. A brief connection hiccup shows as a short freeze and catch-up, not as lost punches. Keep the host's game tab in front: a hidden host tab pauses the fight. Connections go peer-to-peer through the public PeerJS broker. Very strict networks (some school or office Wi-Fi) may block them.
 
+## December 8 audio and guest-control fixes
+- Guest bumper holds and releases now reach the host, as does the two-bumper push. Held-arm state is included in snapshots; lost input releases the held arm. Both players should refresh before joining. Bumper layout provides hold-to-extend; Classic and keyboard retain hold-to-charge. Existing layout preferences are preserved.
+- Reduced crowd level and the crowd rise while rocked. On impact, the entire crowd channel dips by 80% for 180 ms and then recovers smoothly, leaving space for the hit transient.
+- Validation: six guest punch shapes tested through encoded input into host physics, hold/release and snapshot state, push and neutral-input release. Audio samples were decoded and measured; browser fight playback was exercised, but no subjective listening verdict is claimed.
+
 ## December 8 update
 - All 12 built-in styles, latest player-controlled combos, lower extended-arm stamina cost, and closer solo/online camera.
 - Between rounds, complete the corner mini-game, then both players can press Ready to skip the remaining rest. The timer still works if either player does not ready up.
