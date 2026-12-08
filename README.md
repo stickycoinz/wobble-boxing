@@ -18,6 +18,14 @@ Each of you plays on your own computer, with your own camera behind your own fig
 
 Netcode notes: the host's computer runs the physics, and the guest sees the fight about 80 ms behind plus the ping. A brief connection hiccup shows as a short freeze and catch-up, not as lost punches. Keep the host's game tab in front: a hidden host tab pauses the fight. Connections go peer-to-peer through the public PeerJS broker. Very strict networks (some school or office Wi-Fi) may block them.
 
+## December 8 impact update
+- Online hit events preserve the punch-direction vector, restoring the guest's directional camera kick.
+- Clean hits have a stronger, slightly longer camera kick; ordinary clean-hit shake is increased modestly. Blocked-hit feedback stays lighter.
+- Default power-punch drive takes 5% longer. Quick-punch chaining and saved custom-punch timing remain unchanged.
+- Standing punches briefly retain settled foot placement during the drive; walking, pivoting and balance corrections remain available.
+- Automated checks pass for shared hit vectors and guest hold/release/push. Physical controller verification in a live online match is pending user testing.
+- Both players should refresh before joining. Saved styles, punches and control preferences are not overwritten.
+
 ## December 8 audio and guest-control fixes
 - Guest bumper holds and releases now reach the host, as does the two-bumper push. Held-arm state is included in snapshots; lost input releases the held arm. Both players should refresh before joining. Bumper layout provides hold-to-extend; Classic and keyboard retain hold-to-charge. Existing layout preferences are preserved.
 - Reduced crowd level and the crowd rise while rocked. On impact, the entire crowd channel dips by 80% for 180 ms and then recovers smoothly, leaving space for the hit transient.
