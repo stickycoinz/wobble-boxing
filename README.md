@@ -69,3 +69,11 @@ Player 2 on the same PC uses the arrows and the number pad. Press **H** in the g
 
 ---
 Written from scratch. Libraries: three.js (MIT), Rapier (Apache-2.0), PeerJS (MIT); see THIRD_PARTY_NOTICES.md.
+
+## December 8 current articulated build
+- Publishes the current articulated-body test, with the faster punch release, grounded-leg tracking, head-hook targeting and revised visual wrist alignment.
+- Adds the supplied detailed left/right gloves and the fitted shorts while retaining all twelve built-in styles and existing controls.
+- Glove Colors is available in the menu and Pose Lab. Each boxer slot has its own color; leather texture detail remains visible. Save gloves uses a separate local browser setting. Colors are not yet synchronized between online peers.
+- Existing punches and style saves on this site remain in browser storage. Localhost saves do not automatically transfer to this site's separate browser storage.
+- Game and editor were rebuilt together. Automated checks passed for all twelve styles' combo timing, guest held punches/releases/pushes, and independent glove-color persistence and bounded visual wrist rotation. This publish does not claim a new two-computer controller playtest.
+- Facial cuts/swelling and replacement shorts assets are not part of this release.
