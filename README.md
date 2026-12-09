@@ -92,3 +92,10 @@ Written from scratch. Libraries: three.js (MIT), Rapier (Apache-2.0), PeerJS (MI
 - Normal hooks and uppercuts deal 40% less damage and wear after caps. Existing counter situations retain previous damage. Normal heavy follow-ups have reduced finishing probability.
 - Retains controls, saved profiles, punch paths and timing. Controlled hit comparisons cover all twelve styles; combo checks passed.
 - Peek-a-Boo step-in/rising head-hook revisions are NOT included in this release; they remain separate local work.
+
+## December 8 hook response and weighted steps
+- Publishes the current local build: Peek-a-Boo head-hook step/rise and arc, without the extra windup delay; shorter Classic head-hook preparation. Jab/straight paths, controls and combo timing retained.
+- Slows rapid foot stepping, extends planted holds and adjusts leg tracking and foot grip. These foot-only changes retain punch motor settings and the endurance update.
+- Includes all twelve built-in styles, current jab/heavy-hit balance, settings, gloves and editor. Existing browser saves and storage keys are unchanged.
+- Checks: 72 punch starts, twelve-style combos, guest holds/releases/pushes, endurance, controlled heavy-hit balance and build. Moving Classic CPU review registered lead/rear head-hook contacts. Foot metrics improved cadence and average planted speed in three tested styles, but do not establish that all visible floating is eliminated. Overall CPU durability remains a tuning issue; existing counters retain their previous damage.
+- Supersedes the earlier note that Peek-a-Boo hook revisions were local-only. No new two-computer controller test is claimed.
