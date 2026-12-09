@@ -86,3 +86,9 @@ Written from scratch. Libraries: three.js (MIT), Rapier (Apache-2.0), PeerJS (MI
 - Reduces accumulated head/body wear by 20% while retaining impact forces and counter/knockdown behavior.
 - Includes the earlier twelve styles, combo and camera behavior, detailed glove colors and saved-profile support. Existing saved punches/styles are not migrated or overwritten.
 - Validation: build, settings remap/audio-routing checks, twelve-style glove orientation and combo checks, guest hold/release/push checks, controlled endurance and durability tests. Visual inspections covered Classic, Peek-a-Boo and Mummy; no new two-computer controller playtest is claimed.
+
+## December 8 punch-damage balance
+- Lowers jab damage and accumulated head wear; closes the generic rocked-threshold bypass while retaining flurry and already-rocked finishing rules.
+- Normal hooks and uppercuts deal 40% less damage and wear after caps. Existing counter situations retain previous damage. Normal heavy follow-ups have reduced finishing probability.
+- Retains controls, saved profiles, punch paths and timing. Controlled hit comparisons cover all twelve styles; combo checks passed.
+- Peek-a-Boo step-in/rising head-hook revisions are NOT included in this release; they remain separate local work.
