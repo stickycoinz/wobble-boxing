@@ -77,3 +77,12 @@ Written from scratch. Libraries: three.js (MIT), Rapier (Apache-2.0), PeerJS (MI
 - Existing punches and style saves on this site remain in browser storage. Localhost saves do not automatically transfer to this site's separate browser storage.
 - Game and editor were rebuilt together. Automated checks passed for all twelve styles' combo timing, guest held punches/releases/pushes, and independent glove-color persistence and bounded visual wrist rotation. This publish does not claim a new two-computer controller playtest.
 - Facial cuts/swelling and replacement shorts assets are not part of this release.
+
+## December 8 settings and endurance update
+- Corrects the imported glove palm/back orientation and uses anatomical wrist references: inward guards for Classic and Peek-a-Boo, forward palms for Mummy, controlled punch pronation and return.
+- Adds Settings with keyboard mappings for both players and remappable Bumper controller actions. Existing default controls remain unchanged; duplicate controller assignments swap actions. Legacy layouts and corner-minigame prompts retain their own mappings.
+- Adds master mute and separate master, effects and crowd volume controls, including synthesized impact sounds, heartbeat, ringing and UI sounds. Settings use their own browser storage key.
+- Fixes automatic idle bob/weave consuming stamina; improves regeneration and reduces power-punch cost and body-hit stamina penalties.
+- Reduces accumulated head/body wear by 20% while retaining impact forces and counter/knockdown behavior.
+- Includes the earlier twelve styles, combo and camera behavior, detailed glove colors and saved-profile support. Existing saved punches/styles are not migrated or overwritten.
+- Validation: build, settings remap/audio-routing checks, twelve-style glove orientation and combo checks, guest hold/release/push checks, controlled endurance and durability tests. Visual inspections covered Classic, Peek-a-Boo and Mummy; no new two-computer controller playtest is claimed.
