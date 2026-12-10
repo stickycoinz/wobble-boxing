@@ -109,3 +109,11 @@ Written from scratch. Libraries: three.js (MIT), Rapier (Apache-2.0), PeerJS (MI
 - Reviewed a new 24-second real-time Mummy-versus-CPU recording as sequential frames, including turns, contact and retreat. Foot settling is improved, not perfectly motionless under contact. Shared simulation checks cover Classic, Peek-a-Boo and Mummy release/retreat in both player slots; this release was not retested on a physical tablet or an actual 160 ms connection.
 - Saved styles/punches are not migrated or overwritten. Both players should reload before joining an online match.
 - Previous published version preserved at `backup/github-before-planted-feet-touch-2026-12-09` (24520a4).
+
+## December 9 combined touch gestures
+- Touch only: keep the left movement stick held while dragging from STR, HOOK or UPPER to slip/duck/lean with the right thumb. Releasing the button uses the existing punch release logic.
+- Dragging across another punch button keeps the originally selected punch; gaps in the punch cluster weave without throwing.
+- Weave carries for 180 ms between touches, then returns smoothly using elapsed time rather than frame count. Touch cancellation clears that gesture without releasing the movement finger.
+- Controller and keyboard mappings, punch mechanics, stamina, and save storage are unchanged. Pose Lab is unchanged by this release.
+- Verified through synthetic multi-touch browser events during the live fight, including button crossing, separate releases/cancellation and return to neutral. Physical tablet testing remains for the player.
+- Previous published build preserved at `backup/github-before-combined-touch-2026-12-09` (fcb014e).
