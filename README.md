@@ -99,3 +99,13 @@ Written from scratch. Libraries: three.js (MIT), Rapier (Apache-2.0), PeerJS (MI
 - Includes all twelve built-in styles, current jab/heavy-hit balance, settings, gloves and editor. Existing browser saves and storage keys are unchanged.
 - Checks: 72 punch starts, twelve-style combos, guest holds/releases/pushes, endurance, controlled heavy-hit balance and build. Moving Classic CPU review registered lead/rear head-hook contacts. Foot metrics improved cadence and average planted speed in three tested styles, but do not establish that all visible floating is eliminated. Overall CPU durability remains a tuning issue; existing counters retain their previous damage.
 - Supersedes the earlier note that Peek-a-Boo hook revisions were local-only. No new two-computer controller test is claimed.
+
+## December 9 local-build publication
+- Publishes the current 12-style build, including the previously local guard, whiff, exhaustion and durability fixes, controller focus/disconnect reset, and slower stepping.
+- Foot planting now includes damped contact-point rotation and bounded downward settling; ordinary walking steps start from the actual foot position. Punch paths, motor gains, combos, damage/stamina settings and control mappings were not changed in this foot pass.
+- Removes the torso/hips angle readout while retaining the existing torso movement and power hint.
+- Landscape touch weave pad moved away from the centre; redundant head-control help hidden in short landscape views.
+- Adds dedicated corner-game touch buttons with queued press edges, separate from combat controls. Cutman and mitt taps verified through the browser UI at 844x390. Physical tablet testing remains necessary; this does not introduce a new two-thumb movement/weave/punch scheme.
+- Reviewed a new 24-second real-time Mummy-versus-CPU recording as sequential frames, including turns, contact and retreat. Foot settling is improved, not perfectly motionless under contact. Shared simulation checks cover Classic, Peek-a-Boo and Mummy release/retreat in both player slots; this release was not retested on a physical tablet or an actual 160 ms connection.
+- Saved styles/punches are not migrated or overwritten. Both players should reload before joining an online match.
+- Previous published version preserved at `backup/github-before-planted-feet-touch-2026-12-09` (24520a4).
