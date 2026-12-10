@@ -117,3 +117,12 @@ Written from scratch. Libraries: three.js (MIT), Rapier (Apache-2.0), PeerJS (MI
 - Controller and keyboard mappings, punch mechanics, stamina, and save storage are unchanged. Pose Lab is unchanged by this release.
 - Verified through synthetic multi-touch browser events during the live fight, including button crossing, separate releases/cancellation and return to neutral. Physical tablet testing remains for the player.
 - Previous published build preserved at `backup/github-before-combined-touch-2026-12-09` (fcb014e).
+
+## December 9 online jitter recovery
+- Corrects guest snapshot clock estimation: least-delayed packets have the largest host-minus-arrival offset. Delayed bursts no longer establish a persistently stale display clock.
+- Bounds queued outgoing snapshots to roughly two snapshot sizes instead of 64 KB; reliable input and event delivery are retained.
+- Online status includes host FPS, worst frame interval and outgoing queue size to distinguish host stalls from packet delay.
+- Handles rejected pointer-lock promises and selects the supported PCF shadow mode directly.
+- A controlled 600 ms packet-stall test recovered to 100 ms display age instead of 679 ms. Two real PeerJS clients with approximately 42 ms baseline RTT and recurring simulated delivery stalls received and executed guest straight/hook/upper inputs with movement and weave, returned to neutral, and delivered hit events. Physical devices and the Texas connection still need player testing; this is not proof that all reported lag is resolved.
+- Punch mechanics, stamina, control mappings and save storage are unchanged. Temporary test hooks are excluded. Both players must reload before retesting.
+- Previous published version preserved at `backup/github-before-online-jitter-fix-2026-12-09` (e1cb919).
